@@ -1,0 +1,29 @@
+# OpenCrux 依赖清单
+# Python 3.11+
+
+# API 网关
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+python-multipart
+
+# Agent 核心编排
+langchain-core>=0.3.0
+openai>=1.0.0
+httpx>=0.27.0
+
+# SSH 远程操控
+paramiko>=3.4.0
+
+# 跨进程中间件
+redis>=5.0.0
+
+# 数据校验与配置管理
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+pyyaml>=6.0
+
+# 文件处理
+PyPDF2>=3.0.0
+
+# 网页搜索
+tavily-python>=0.5.0

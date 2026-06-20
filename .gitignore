@@ -1,0 +1,8 @@
+.data/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+dump.rdb
+.DS_Store
+config/user_config.yaml
